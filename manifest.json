@@ -7,7 +7,7 @@
   "gameVersions": [
     {
       "md5": "c8f75f97aa351ecc04e3d8dafca109a5",
-      "version": "2.1.237",
+      "version": "2.1.238",
       "isLatest": true,
       "dlls": [
         {
@@ -22,7 +22,7 @@
         },
         {
           "name": "Linj.dll",
-          "md5": "f6003c8da2756515b37df9d52f720d60",
+          "md5": "a4ad4fc141102538a743a2f5b92627ad",
           "url": "https://raw.githubusercontent.com/escccccccc/Lineage/refs/heads/main/Linj.dll"
         },
         {
