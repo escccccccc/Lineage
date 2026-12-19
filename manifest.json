@@ -6,13 +6,13 @@
   },
   "gameVersions": [
     {
-      "md5": "c8f75f97aa351ecc04e3d8dafca109a5",
-      "version": "2.1.238",
+      "md5": "d81618b9f782448a945592c3c56be290",
+      "version": "2.1.239",
       "isLatest": true,
       "dlls": [
         {
           "name": "LCore.dll",
-          "md5": "3f40af3417e591c0ba8e0a8d3bef9076",
+          "md5": "ca1d589399f7ec5c15c1f15d55cf02dd",
           "url": "https://raw.githubusercontent.com/escccccccc/Lineage/refs/heads/main/LCore.dll"
         },
         {
@@ -31,9 +31,9 @@
           "url": "https://raw.githubusercontent.com/escccccccc/Lineage/refs/heads/main/msjh.txt"
         },
         {
-          "name": "26.12.16.2002_Game.bin",
-          "md5": "d7c41cfc9a3bd8423864402619d13be2",
-          "url": "https://raw.githubusercontent.com/escccccccc/Lineage/refs/heads/main/26.12.16.2002_Game.bin"
+          "name": "26.12.18.2001_Game.bin",
+          "md5": "6d631effc01ecb2cdacccb71ae31b5f8",
+          "url": "https://raw.githubusercontent.com/escccccccc/Lineage/refs/heads/main/26.12.18.2001_Game.bin"
         }
       ]
     }
