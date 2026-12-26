@@ -7,7 +7,7 @@
   "gameVersions": [
     {
       "md5": "6af477f2551b0e88f5e4daa8bd453510",
-      "version": "2.1.273",
+      "version": "2.1.274",
       "isLatest": true,
       "dlls": [
         {
@@ -17,7 +17,7 @@
         },
         {
           "name": "SDK.dll",
-          "md5": "3bb4c3139c7c27b7c9b2d22c6cd616df",
+          "md5": "017d229e75428b0a3ed01ed3fc059955",
           "url": "https://raw.githubusercontent.com/escccccccc/Lineage/refs/heads/main/SDK.dll"
         },
         {
